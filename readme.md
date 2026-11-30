@@ -32,6 +32,7 @@ A curated list of awesome Pomodoro technique tools, resources, and related proje
 - [Pomofocus](https://pomofocus.io/) - Simple and clean Pomodoro timer
 - [Marinara Timer](https://marinara-timer.com/) - Flexible Pomodoro timer with audio notifications
 - [Pomodor](https://pomodor.app/) - Graphical and customizable Pomodoro timer
+- [YayPomo](https://yaypomo.com/) - Focus workspace with ambient scenes, a Pomodoro timer, lo-fi music, and optional Spotify
 
 ## CLI Tools
 
