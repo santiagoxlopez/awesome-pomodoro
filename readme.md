@@ -32,6 +32,7 @@ A curated list of awesome Pomodoro technique tools, resources, and related proje
 - [Pomofocus](https://pomofocus.io/) - Simple and clean Pomodoro timer
 - [Marinara Timer](https://marinara-timer.com/) - Flexible Pomodoro timer with audio notifications
 - [Pomodor](https://pomodor.app/) - Graphical and customizable Pomodoro timer
+- [StudiesTimer](https://studiestimer.com/) - Free Pomodoro, countdown, and stopwatch study timer with task tracking, ambient sounds, and live study rooms (Web, iOS, Android)
 
 ## CLI Tools
 
