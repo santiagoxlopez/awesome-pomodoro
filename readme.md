@@ -25,6 +25,7 @@ A curated list of awesome Pomodoro technique tools, resources, and related proje
 
 - [Forest](https://www.forestapp.cc/) - Stay focused, be present (iOS, Android)
 - [Focus To-Do](https://www.focustodo.cn/) - Pomodoro Timer & To Do List (iOS, Android)
+- [Pomodoro Focus Timer](https://play.google.com/store/apps/details?id=com.play3rs.pomodoro) - Pomodoro timer for study and work with a task list and session stats, works offline (Android)
 - [Bear Focus Timer](https://apps.apple.com/us/app/bear-focus-timer/id1328806990) - Minimalist timer with white noise (iOS)
 
 ## Web Apps
